@@ -33,7 +33,7 @@ This XML file contains the modifications used to explain a possible difference b
 
 As mentioned before, this fixed set of pipeline modifications can be complemented with modifications found in PRIDE for the experiment of interest. In [GUI mode](#gui-mode), a dialog is shown if one or more PRIDE modifications have a similar mass compared to the pipeline PTMs.
 ## Output
-The pipeline produces two result files. The first one (_<experiment accession>_.txt) contains the fragment ion annotations for each identified spectrum. The second one (_<experiment accession>__mods.txt_) contains the subset of modifications that could actually explain a precursor mass deviation. These files can be imported (back) into the GUI for further analysis. Please note that for the moment, result files from processed PRIDE xml experiments can be imported, but the identifications details can't be explored.
+The pipeline produces two result files. The first one (_/<experiment accession>/_.txt) contains the fragment ion annotations for each identified spectrum. The second one (_/<experiment accession/>_mods.txt_) contains the subset of modifications that could actually explain a precursor mass deviation. These files can be imported (back) into the GUI for further analysis. Please note that for the moment, result files from processed PRIDE xml experiments can be imported, but the identifications details can't be explored.
 
 In case of an unexpected error, the log file (pride-asa-pipeline.log) can be found in the _user_ root folder.
 
