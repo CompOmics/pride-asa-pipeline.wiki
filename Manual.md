@@ -22,7 +22,7 @@ Most of the parameter values in this file should be left to their default values
   * `massrecalibrator.minimum_peptide_count`: the minimum number of identifications per charge state used for the recalibration. Else the analyzer instrument default values are used.
 
 ### pride_asap_modifications.xml
-This XML file contains the modifications used to explain a possible difference between the experimental and theoretical precursor mass. It can be edited or replaced (_Edit_ -> _Modifications_ in GUI mode) by a modifications result file. The accompanying XML schema can be found in the [here][http://genesis.ugent.be/uvpublicdata/pride-asa-pipeline/modifications.xsd]. 
+This XML file contains the modifications used to explain a possible difference between the experimental and theoretical precursor mass. It can be edited or replaced (_Edit_ -> _Modifications_ in GUI mode) by a modifications result file. The accompanying XML schema can be found in the [here](http://genesis.ugent.be/uvpublicdata/pride-asa-pipeline/modifications.xsd). 
 
 As mentioned before, this fixed set of pipeline modifications can be complemented with modifications found in PRIDE for the experiment of interest. In [GUI mode](#gui-mode), a dialog is shown if one or more PRIDE modifications have a similar mass compared to the pipeline PTMs.
 ## Output
