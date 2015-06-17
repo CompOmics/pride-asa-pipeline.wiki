@@ -1,9 +1,9 @@
-  *[In a nutshell](#in-a-netshell)
-  *[Configuration](#configuration)
-  *[Output](#output)
-  *[Command line mode](#command-line-mode)
-  *[GUI mode](#gui-mode)
-  *[Use pride-asap as Maven dependency](#use-pride-asap-as-maven-dependency)
+  * [In a nutshell](#in-a-netshell)
+  * [Configuration](#configuration)
+  * [Output](#output)
+  * [Command line mode](#command-line-mode)
+  * [GUI mode](#gui-mode)
+  * [Use pride-asap as Maven dependency](#use-pride-asap-as-maven-dependency)
 
 ## In a nutshell
 For a given experiment, identifications and spectra are retrieved from the PRIDE public MySQL database or a PRIDE xml file and processed into three categories, with `Δm` the mass difference between the experimental and theoretical precursor mass:
