@@ -1,3 +1,5 @@
+# Manual
+
   * [In a nutshell](#in-a-netshell)
   * [Configuration](#configuration)
   * [Output](#output)
