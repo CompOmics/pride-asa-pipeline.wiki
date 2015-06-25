@@ -1,4 +1,5 @@
 Welcome to the pride-asa-pipeline wiki!
 
 This wiki consists of the following page:
-  * [[Manual: how to run the pipeline|Manual]]
+
+  * [Manual: how to run the pipeline](https://github.com/compomics/pride-asa-pipeline/wiki/Manual)
